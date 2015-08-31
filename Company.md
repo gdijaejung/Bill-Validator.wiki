@@ -1,4 +1,4 @@
-- 코인빌 (국내 지폐, 세계 지폐 가능)
+- 코인빌 (세계 지폐)
     - http://www.coinbill.co.kr/sub01.htm
 - 씨케이테크놀로지 (국내 지폐)
     - http://www.ck-tec.com/index.htm
@@ -10,6 +10,6 @@
     - http://www.i-oneplus.co.kr/bbs/board.php?bo_table=24
 - 한국코인 (국내 지폐)
     - http://www.kcom21.co.kr/
-- 스카이디스플레이 (국내, 세계 지폐)
+- 스카이디스플레이 (세계 지폐)
     - http://www.skydisplay.co.kr/
 
