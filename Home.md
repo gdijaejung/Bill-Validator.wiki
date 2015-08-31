@@ -1,4 +1,4 @@
 Welcome to the Bill-Validator wiki!
 
-[[Company]]
-[[고려사항]]
+- [[Company]]
+- [[고려사항]]
