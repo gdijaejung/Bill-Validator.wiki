@@ -4,4 +4,12 @@
     - http://www.ck-tec.com/index.htm
 - 푸른기술 (세계 지폐)
     - http://puloon.kr.ecplaza.net/products.asp
+- 진테크 (국내 지폐)
+    - http://www.chintech.co.kr/
+- 원플러스 (국내 지폐)
+    - http://www.i-oneplus.co.kr/bbs/board.php?bo_table=24
+- 한국코인 (국내 지폐)
+    - http://www.kcom21.co.kr/
+- 스카이디스플레이 (국내, 세계 지폐)
+    - http://www.skydisplay.co.kr/
 
